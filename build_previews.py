@@ -129,12 +129,14 @@ def build() -> None:
             "phoneDisplay": lead["phoneDisplay"],
             "phoneHref": lead["phoneHref"],
             "email": lead.get("email", ""),
-            "rating": lead["rating"],
-            "reviewCount": lead["reviewCount"],
+            "rating": lead.get("rating", ""),
+            "reviewCount": lead.get("reviewCount", ""),
+            "ratingSummary": lead.get("ratingSummary", ""),
             "heroHeadline": lead["heroHeadline"],
             "heroAccent": lead["heroAccent"],
             "heroSub": lead["heroSub"],
-            "reviews": lead["reviews"],
+            "reviews": lead.get("reviews", []),
+            "highlights": lead.get("highlights", []),
             **preset,
         }
         rendered = TEMPLATE.replace(

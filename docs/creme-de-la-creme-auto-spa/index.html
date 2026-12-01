@@ -355,6 +355,7 @@
   "email": "",
   "rating": "5.0",
   "reviewCount": "88",
+  "ratingSummary": "",
   "heroHeadline": "5.0-Star Mobile Auto Spa —",
   "heroAccent": "While You Work or Relax at Home.",
   "heroSub": "From Wash & Wax packages to deep seat stain, odor, and mold removal across Charlotte. Fast quote responses and spotless results.",
@@ -375,6 +376,7 @@
       "vehicle": "Wash & Wax Package"
     }
   ],
+  "highlights": [],
   "currency": "$",
   "trustBadge1": "We Come to Your Home or Office",
   "trustBadge2": "Transparent Upfront Pricing",
@@ -451,7 +453,7 @@
       <nav class="nav-links">
         <a href="#packages">Packages</a>
         <a href="#how-it-works">How It Works</a>
-        <a href="#reviews">Reviews</a>
+        <a href="#reviews" id="navReviewsLink">Reviews</a>
         <a href="#quote">Instant Quote</a>
       </nav>
       <div class="nav-actions">
@@ -476,7 +478,7 @@
             <a data-bind-href="phoneHref" href="#" class="btn btn-outline btn-lg">Call <span data-bind="phoneDisplay"></span></a>
           </div>
           <div class="trust-row">
-            <div class="trust-item"><span class="stars">★★★★★</span> <strong><span data-bind="rating"></span>/5</strong> (<span data-bind="reviewCount"></span> Google Reviews)</div>
+            <div class="trust-item"><span class="stars">★★★★★</span> <strong id="trustRatingText"></strong></div>
             <div class="trust-item">✓ <span data-bind="trustBadge1"></span></div>
             <div class="trust-item">✓ <span data-bind="trustBadge2"></span></div>
           </div>
@@ -567,8 +569,8 @@
     <section id="reviews">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">Verified Google Reviews</div>
-          <h2>Rated <span data-bind="rating"></span> Stars in <span data-bind="cityArea"></span></h2>
+          <div class="eyebrow" id="bottomEyebrow">Verified Google Reviews</div>
+          <h2 id="bottomHeading"></h2>
         </div>
         <div class="grid-3" id="reviewsGrid"></div>
       </div>
@@ -612,12 +614,23 @@
         const key = el.getAttribute("data-bind-href");
         if (cfg[key]) el.setAttribute("href", cfg[key]);
       });
+
+      const trustRatingEl = document.getElementById("trustRatingText");
+      if (cfg.ratingSummary) {
+        trustRatingEl.textContent = cfg.ratingSummary;
+      } else if (cfg.rating && cfg.reviewCount) {
+        trustRatingEl.textContent = `${cfg.rating}/5 (${cfg.reviewCount} Google Reviews)`;
+      } else if (cfg.rating) {
+        trustRatingEl.textContent = `${cfg.rating}/5 Rated Local Service`;
+      } else {
+        trustRatingEl.textContent = `Top-Rated Local Mobile Service`;
+      }
+
       if (cfg.email) {
         document.getElementById("emailWrap").style.display = "inline";
         document.getElementById("emailLink").href = `mailto:${cfg.email}`;
       }
 
-      // Render vehicle chips
       const vehicleChips = document.getElementById("vehicleChips");
       let vehicleAdd = 0;
       let vehicleLabel = cfg.vehicles[0].label;
@@ -639,7 +652,6 @@
         vehicleChips.appendChild(btn);
       });
 
-      // Render packages
       const pkgSelect = document.getElementById("pkgSelect");
       const packagesGrid = document.getElementById("packagesGrid");
 
@@ -663,20 +675,42 @@
         packagesGrid.appendChild(card);
       });
 
-      // Render reviews
       const reviewsGrid = document.getElementById("reviewsGrid");
-      cfg.reviews.forEach((rev) => {
-        const card = document.createElement("div");
-        card.className = "card";
-        card.innerHTML = `
-          <div>
-            <div class="stars" style="margin-bottom: 10px;">★★★★★</div>
-            <p class="review-quote">"${rev.quote}"</p>
-          </div>
-          <div class="reviewer">${rev.author}<span>${rev.vehicle}</span></div>
-        `;
-        reviewsGrid.appendChild(card);
-      });
+      const bottomEyebrow = document.getElementById("bottomEyebrow");
+      const bottomHeading = document.getElementById("bottomHeading");
+
+      if (cfg.reviews && cfg.reviews.length) {
+        bottomEyebrow.textContent = "Verified Google Reviews";
+        bottomHeading.textContent = cfg.rating ? `Rated ${cfg.rating} Stars in ${cfg.cityArea}` : `Trusted Across ${cfg.cityArea}`;
+        cfg.reviews.forEach((rev) => {
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <div>
+              <div class="stars" style="margin-bottom: 10px;">★★★★★</div>
+              <p class="review-quote">"${rev.quote}"</p>
+            </div>
+            <div class="reviewer">${rev.author}<span>${rev.vehicle}</span></div>
+          `;
+          reviewsGrid.appendChild(card);
+        });
+      } else if (cfg.highlights && cfg.highlights.length) {
+        document.getElementById("navReviewsLink").textContent = "Why Us";
+        bottomEyebrow.textContent = `Built for ${cfg.cityArea}`;
+        bottomHeading.textContent = `Why Drivers Choose ${cfg.businessName}`;
+        cfg.highlights.forEach((hl) => {
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <div>
+              <span class="pkg-tag">${hl.tag}</span>
+              <h3>${hl.title}</h3>
+              <p style="color: var(--muted); font-size: 14px;">${hl.desc}</p>
+            </div>
+          `;
+          reviewsGrid.appendChild(card);
+        });
+      }
 
       const priceEl = document.getElementById("estimatePrice");
       function updateEstimate() {
@@ -697,11 +731,10 @@
       document.getElementById("quoteForm").addEventListener("submit", (e) => {
         e.preventDefault();
         const name = document.getElementById("custName").value.trim();
-        const phone = document.getElementById("custPhone").value.trim();
         const pkgText = pkgSelect.options[pkgSelect.selectedIndex].text;
         const msg = document.getElementById("formMsg");
         msg.style.display = "block";
-        msg.textContent = `Estimate locked for ${name} (${vehicleLabel} • ${pkgText} = ${priceEl.textContent}). Expect a quick text/call from ${cfg.phoneDisplay} to confirm your slot!`;
+        msg.textContent = `Estimate locked for ${name} (${vehicleLabel} • ${pkgText} = ${priceEl.textContent}). Expect a quick reply from ${cfg.phoneDisplay} to confirm your slot!`;
       });
     })();
   </script>

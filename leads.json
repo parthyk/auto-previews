@@ -277,5 +277,322 @@
         "vehicle": "Family Interior Deep Clean"
       }
     ]
+  },
+  {
+    "slug": "bay-area-mobile-detailing",
+    "region": "US - FL",
+    "businessName": "Bay Area Mobile Detailing",
+    "cityArea": "Tampa, FL",
+    "phoneDisplay": "(813) 400-9575",
+    "phoneHref": "tel:+18134009575",
+    "email": "bayareamobiledetailing@gmail.com",
+    "ratingSummary": "5.0/5 Rated • 8+ Years Experience",
+    "mode": "US",
+    "heroHeadline": "5.0-Star Mobile Detailing & Ceramic —",
+    "heroAccent": "Brought Straight to You in Tampa.",
+    "heroSub": "8+ years restoring Tampa vehicles with paint correction, ceramic coatings, and deep stain/mold removal—with 60-second upfront estimates.",
+    "highlights": [
+      {
+        "tag": "8+ Years Trusted",
+        "title": "5.0-Star Local Reputation",
+        "desc": "Proven showroom-grade results across Tampa Bay for daily drivers, luxury vehicles, and family SUVs."
+      },
+      {
+        "tag": "Deep Restoration",
+        "title": "Stain, Mold & Paint Correction",
+        "desc": "Specialized interior extraction alongside multi-stage paint correction and long-term ceramic protection."
+      },
+      {
+        "tag": "Zero Hassle",
+        "title": "Instant Driveway Quotes",
+        "desc": "Clear starting pricing and fast scheduling at your home or workplace—no shop drop-off needed."
+      }
+    ]
+  },
+  {
+    "slug": "quintanos-mobile-detailing",
+    "region": "US - FL",
+    "businessName": "Quintano's Mobile Detailing",
+    "cityArea": "Tampa Bay & Central Florida",
+    "phoneDisplay": "(813) 410-4748",
+    "phoneHref": "tel:+18134104748",
+    "email": "quintanosmobile@gmail.com",
+    "rating": "5.0",
+    "reviewCount": "120+",
+    "mode": "US",
+    "heroHeadline": "900+ Vehicles Detailed —",
+    "heroAccent": "Self-Contained Mobile Care in Tampa Bay.",
+    "heroSub": "Fully equipped mobile vans bringing our own water, electricity, ceramic coatings, and paint enhancement directly to your home or office.",
+    "highlights": [
+      {
+        "tag": "900+ Vehicles",
+        "title": "120+ Five-Star Google Reviews",
+        "desc": "Trusted across Tampa, Clearwater, St. Petersburg, and Orlando for consistent, showroom-level finishes."
+      },
+      {
+        "tag": "Fully Self-Contained",
+        "title": "Onboard Water & Power",
+        "desc": "Zero hookups required—we arrive ready to detail at your apartment, office parking lot, or driveway."
+      },
+      {
+        "tag": "Paint Protection",
+        "title": "Ceramic & Paint Enhancement",
+        "desc": "Deep gloss polishing and hydrophobic ceramic protection built to handle Florida sun and heat."
+      }
+    ]
+  },
+  {
+    "slug": "the-true-touch-mobile-detailing",
+    "region": "US - NC",
+    "businessName": "The True Touch Mobile Detailing",
+    "cityArea": "Charlotte & Lake Norman, NC",
+    "phoneDisplay": "(704) 763-0752",
+    "phoneHref": "tel:+17047630752",
+    "email": "thetruetouchclt@gmail.com",
+    "rating": "5.0",
+    "reviewCount": "140+",
+    "mode": "US",
+    "heroHeadline": "5.0-Star Mobile Detailing —",
+    "heroAccent": "Better-Than-New Results in Charlotte.",
+    "heroSub": "Meticulous interior refreshes, pet hair & stain removal, steam cleaning, and hand wax sealants—delivered on time across South Charlotte & Lake Norman.",
+    "highlights": [
+      {
+        "tag": "140+ Reviews",
+        "title": "5.0-Star Client Satisfaction",
+        "desc": "Customers consistently praise Chris for punctuality, clear communication, and better-than-new interiors."
+      },
+      {
+        "tag": "Interior Specialists",
+        "title": "Steam, Stain & Pet Hair Removal",
+        "desc": "Deep shampooing, leather conditioning, and odor neutralizers that reset heavily used cabins."
+      },
+      {
+        "tag": "Transparent Tiers",
+        "title": "Upfront Packages & Walk-Around",
+        "desc": "We help match the right package to your vehicle and confirm every detail right at your driveway."
+      }
+    ]
+  },
+  {
+    "slug": "longhorn-mobile-detailing",
+    "region": "US - TX",
+    "businessName": "Longhorn Mobile Detailing",
+    "cityArea": "Austin & Dripping Springs, TX",
+    "phoneDisplay": "(512) 829-7189",
+    "phoneHref": "tel:+15128297189",
+    "email": "longhornmobiledetailing@gmail.com",
+    "ratingSummary": "Top-Rated Austin & Hill Country Detailing",
+    "mode": "US",
+    "heroHeadline": "Greater Austin Mobile Detailing —",
+    "heroAccent": "Showroom Shine Without Leaving Home.",
+    "heroSub": "Premium mobile car care and aesthetic enhancements serving Austin, Dripping Springs, and the Texas Hill Country—get your estimate in 60 seconds.",
+    "highlights": [
+      {
+        "tag": "Wide Coverage",
+        "title": "Austin & Texas Hill Country",
+        "desc": "Convenient doorstep scheduling across Greater Austin and Dripping Springs on your timeline."
+      },
+      {
+        "tag": "Aesthetic Care",
+        "title": "Interior & Exterior Craftsmanship",
+        "desc": "Thorough cabin resets, trim restoration, and gloss-enhancing exterior protection."
+      },
+      {
+        "tag": "Fast Estimates",
+        "title": "60-Second Quote Calculator",
+        "desc": "Pick your vehicle size and package online to lock in upfront pricing before we roll out."
+      }
+    ]
+  },
+  {
+    "slug": "monkey-mobile-detailing",
+    "region": "US - TX",
+    "businessName": "Monkey Mobile Detailing",
+    "cityArea": "Austin & Round Rock, TX",
+    "phoneDisplay": "(512) 588-9351",
+    "phoneHref": "tel:+15125889351",
+    "email": "monkeymobiledetail@gmail.com",
+    "rating": "4.9",
+    "ratingSummary": "4.9/5 Rated • Insured Mobile Service",
+    "mode": "US",
+    "heroHeadline": "4.9-Star Insured Mobile Detailing —",
+    "heroAccent": "North Austin & Round Rock.",
+    "heroSub": "Punctual, fully insured interior and exterior detailing right in your home or office driveway. Get your instant estimate in seconds.",
+    "highlights": [
+      {
+        "tag": "4.9★ Rated",
+        "title": "Insured & Reliable Service",
+        "desc": "Highly rated across Google and Trustindex for punctual arrivals and thorough driveway transformations."
+      },
+      {
+        "tag": "Easy Communication",
+        "title": "Quick Quotes & Confirmations",
+        "desc": "Transparent estimates upfront—zero guesswork, no waiting rooms, and fast scheduling."
+      },
+      {
+        "tag": "Home or Office",
+        "title": "North Austin & Round Rock",
+        "desc": "We clean your vehicle while you work from home or at the office so your day never slows down."
+      }
+    ]
+  },
+  {
+    "slug": "360-mobile-car-detailing",
+    "region": "US - TX",
+    "businessName": "360 Mobile Car Detailing",
+    "cityArea": "Westlake Hills & Austin, TX",
+    "phoneDisplay": "(737) 321-8394",
+    "phoneHref": "tel:+17373218394",
+    "email": "360mobiledetail@gmail.com",
+    "rating": "4.8",
+    "ratingSummary": "4.8/5 Rated • Westlake Hills & Loop 360",
+    "mode": "US",
+    "heroHeadline": "Precision Driveway Detailing —",
+    "heroAccent": "Westlake Hills & Loop 360.",
+    "heroSub": "Steam disinfection, leather care, and signature paint protection delivered right to your doorstep in Westlake Hills and Central Austin.",
+    "highlights": [
+      {
+        "tag": "4.8★ Local Rating",
+        "title": "Westlake Hills Convenience",
+        "desc": "Tailored doorstep detailing along the Loop 360 corridor with transparent package pricing."
+      },
+      {
+        "tag": "Deep Cabin Care",
+        "title": "Steam Disinfection & Leather Care",
+        "desc": "Safe, thorough interior sanitization and conditioning designed to keep fine cabins looking fresh."
+      },
+      {
+        "tag": "Transparent Tiers",
+        "title": "Essential & Signature Packages",
+        "desc": "Calculate your estimate instantly online and book the exact level of care your vehicle needs."
+      }
+    ]
+  },
+  {
+    "slug": "mobile-detailing-tx",
+    "region": "US - TX",
+    "businessName": "Mobile Detailing TX",
+    "cityArea": "Austin, Round Rock & Cedar Park",
+    "phoneDisplay": "(512) 736-2309",
+    "phoneHref": "tel:+15127362309",
+    "email": "mobiledetailingtx@gmail.com",
+    "rating": "4.9",
+    "ratingSummary": "4.9/5 Rated • Cars, Trucks, RVs & Boats",
+    "mode": "US",
+    "heroHeadline": "4.9-Star Central Texas Detailing —",
+    "heroAccent": "Onboard Water & Power Anywhere.",
+    "heroSub": "At-home or office detailing and polishing across Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville—from daily drivers to heavy trucks.",
+    "highlights": [
+      {
+        "tag": "4.9★ Central TX",
+        "title": "Cars, Trucks, RVs & Boats",
+        "desc": "Equipped for standard sedans, lifted trucks, work vans, and recreational vehicles across Central Texas."
+      },
+      {
+        "tag": "Self-Contained",
+        "title": "Full Mobile Power & Water",
+        "desc": "We bring everything onboard so we can detail at your driveway, jobsite, or office parking space."
+      },
+      {
+        "tag": "Instant Quote",
+        "title": "60-Second Upfront Estimate",
+        "desc": "Choose your vehicle class and package above for immediate pricing with zero hidden fees."
+      }
+    ]
+  },
+  {
+    "slug": "jimmys-mobile-valeting",
+    "region": "UK - LDN",
+    "businessName": "Jimmy's Mobile Valeting",
+    "cityArea": "Erith & Greater London, UK",
+    "phoneDisplay": "07429 059926",
+    "phoneHref": "tel:+447429059926",
+    "email": "jimmysmobilevaleting@gmail.com",
+    "rating": "5.0",
+    "reviewCount": "300+",
+    "mode": "UK",
+    "heroHeadline": "5.0-Star Mobile Valeting —",
+    "heroAccent": "Across Greater London.",
+    "heroSub": "Nearly 300 five-star ratings for home & workplace valeting, machine polishing, and ceramic coatings across London. Get an instant estimate in 60 seconds.",
+    "highlights": [
+      {
+        "tag": "~300 Reviews",
+        "title": "5.0-Star London Reputation",
+        "desc": "Trusted across Erith and Greater London for consistently spotless home and workplace valets."
+      },
+      {
+        "tag": "Pro Finish",
+        "title": "Machine Polishing & Ceramic",
+        "desc": "From maintenance washes to swirl-reducing machine polish and durable ceramic paint protection."
+      },
+      {
+        "tag": "At Your Door",
+        "title": "Home or Workplace Visits",
+        "desc": "Skip the hand car wash queues—get safe, swirl-free valeting right outside your home or office."
+      }
+    ]
+  },
+  {
+    "slug": "ronin-car-valeting",
+    "region": "UK - BHX",
+    "businessName": "Ronin Car Valeting",
+    "cityArea": "Birmingham & West Midlands, UK",
+    "phoneDisplay": "07512 184208",
+    "phoneHref": "tel:+447512184208",
+    "email": "ronincarvaleting@gmail.com",
+    "rating": "5.0",
+    "ratingSummary": "5.0-Star Mobile Valeting • West Midlands",
+    "mode": "UK",
+    "heroHeadline": "5.0-Star Mobile Car Valeting —",
+    "heroAccent": "Birmingham & West Midlands.",
+    "heroSub": "Safe H2O-only washes, deep interior steam cleaning, and signature detailing packages brought directly to your home or workplace.",
+    "highlights": [
+      {
+        "tag": "5.0-Star Focus",
+        "title": "Eco-Friendly Safe Washes",
+        "desc": "Scratch-safe wash methods and pure H2O rinses designed to protect clear coats across Birmingham."
+      },
+      {
+        "tag": "Interior Reset",
+        "title": "Deep Interior Steam Cleaning",
+        "desc": "Sanitise seats, carpets, vents, and high-touch trim for a fresh, factory-clean cabin."
+      },
+      {
+        "tag": "Instant Pricing",
+        "title": "Upfront Mobile Estimates",
+        "desc": "Select your vehicle size and valet tier above for an instant price before booking."
+      }
+    ]
+  },
+  {
+    "slug": "pro-shine-detailing-bristol",
+    "region": "UK - BRS",
+    "businessName": "Pro Shine Detailing Bristol",
+    "cityArea": "Henleaze & Bristol, UK",
+    "phoneDisplay": "07985 488578",
+    "phoneHref": "tel:+447985488578",
+    "email": "proshinedetailingbristol@gmail.com",
+    "ratingSummary": "20+ Years Detailing Experience • Bristol",
+    "mode": "UK",
+    "heroHeadline": "20+ Years Craftsmanship —",
+    "heroAccent": "Mobile Detailing & Ceramic in Bristol.",
+    "heroSub": "Led by Jack with 20+ years in the industry—specializing in paint correction, ceramic coatings, and deep water-extraction interior cleaning across Bristol.",
+    "highlights": [
+      {
+        "tag": "20+ Years Exp",
+        "title": "Master-Level Paint Correction",
+        "desc": "Over two decades of hands-on detailing expertise restoring depth, clarity, and swirl-free gloss."
+      },
+      {
+        "tag": "Deep Extraction",
+        "title": "Hot-Water Interior Cleaning",
+        "desc": "Thorough fabric and carpet extraction that lifts embedded grime, spills, and odours."
+      },
+      {
+        "tag": "Ceramic Protection",
+        "title": "Long-Term Shield for UK Weather",
+        "desc": "Durable ceramic coatings engineered to keep your paintwork glossy and easy to wash year-round."
+      }
+    ]
   }
 ]
